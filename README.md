@@ -62,7 +62,8 @@ Se definió la criticidad de los activos basándose en el impacto al negocio (Co
 ## 📸 6. Evidencias de Funcionamiento
 
 **1. Agentes registrados en Wazuh:**
-![Agentes Wazuh](URL_DE_TU_IMAGEN_AQUI)
+![Agentes Wazuh]<img width="1157" height="629" alt="image" src="https://github.com/user-attachments/assets/3d9f3ef7-baa9-4c98-9024-ab92e560ebd0" />
+
 
 **2. Inventario en GLPI (2 activos):**
 ![Inventario GLPI]<img width="1094" height="572" alt="image" src="https://github.com/user-attachments/assets/1fc79c25-29c1-492c-b199-5a724a467065" />
