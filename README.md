@@ -35,7 +35,7 @@ Esto levantará GLPI y su base de datos MySQL. El panel de administración estar
 
 ---
 
-## 🛡️ 4. Evaluación de Postura de Seguridad (SCA)
+## 4. Evaluación de Postura de Seguridad (SCA)
 
 Se ejecutó el módulo **Security Configuration Assessment (SCA)** de Wazuh para medir la línea base y el impacto de los controles de hardening aplicados.
 
@@ -46,7 +46,7 @@ Se ejecutó el módulo **Security Configuration Assessment (SCA)** de Wazuh para
 
 *(Nota: Las capturas de pantalla de estos escaneos se encuentran en la sección de Evidencias).*
 
-## 📊 5. Matriz de Criticidad de Activos
+## 5. Matriz de Criticidad de Activos
 
 Se definió la criticidad de los activos basándose en el impacto al negocio (Confidencialidad, Integridad y Disponibilidad).
 
@@ -59,14 +59,14 @@ Se definió la criticidad de los activos basándose en el impacto al negocio (Co
 
 **Justificación:** El servidor Ubuntu (UBU-SOC) es crítico porque aloja el SIEM (Wazuh) y el inventario (GLPI). Si un atacante lo compromete o lo tumba, el instituto pierde la visibilidad total de su red (Ceguera del SOC).
 
-## 📸 6. Evidencias de Funcionamiento
+## 6. Evidencias de Funcionamiento
 
 **1. Agentes registrados en Wazuh:**
 ![Agentes Wazuh]<img width="1157" height="629" alt="image" src="https://github.com/user-attachments/assets/3d9f3ef7-baa9-4c98-9024-ab92e560ebd0" />
 
 
 **2. Inventario en GLPI (2 activos):**
-![Inventario GLPI]<img width="1094" height="572" alt="image" src="https://github.com/user-attachments/assets/1fc79c25-29c1-492c-b199-5a724a467065" />
+![Inventario GLPI]<img width="1096" height="566" alt="image" src="https://github.com/user-attachments/assets/770dbbd8-ff70-4584-a7e8-563a2c091522" />
 
 
 **3. Evaluación SCA de Windows (38%):**
