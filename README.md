@@ -65,7 +65,8 @@ Se definió la criticidad de los activos basándose en el impacto al negocio (Co
 ![Agentes Wazuh](URL_DE_TU_IMAGEN_AQUI)
 
 **2. Inventario en GLPI (2 activos):**
-![Inventario GLPI](URL_DE_TU_IMAGEN_AQUI)
+![Inventario GLPI]<img width="1094" height="572" alt="image" src="https://github.com/user-attachments/assets/1fc79c25-29c1-492c-b199-5a724a467065" />
+
 
 **3. Evaluación SCA de Windows (38%):**
 ![SCA Windows](URL_DE_TU_IMAGEN_AQUI)
