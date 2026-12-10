@@ -70,7 +70,8 @@ Se definió la criticidad de los activos basándose en el impacto al negocio (Co
 
 
 **3. Evaluación SCA de Windows (38%):**
-![SCA Windows](URL_DE_TU_IMAGEN_AQUI)
+![SCA Windows]<img width="1164" height="577" alt="image" src="https://github.com/user-attachments/assets/5dd2affd-2b8e-45fc-bc23-1af8776ed050" />
+
 
 ## 👥 7. Autores
 - [Einar Guzman]
