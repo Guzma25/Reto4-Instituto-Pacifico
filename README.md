@@ -5,6 +5,7 @@
 ## 1. Introducción y Contexto
 El presente repositorio documenta la implementación de un esquema de gobierno e identificación de activos para el Instituto Universitario del Pacífico. Ante la falta de visibilidad sobre el hardware y software de la organización, se desplegó una arquitectura de seguridad basada en el NIST CSF 2.0 (funciones Gobernar e Identificar), utilizando herramientas Open Source para inventariar, evaluar la postura de seguridad y detectar vulnerabilidades.
 
+![Diagrama]
 
 ## 2. Arquitectura del Laboratorio
 El núcleo del laboratorio se desplegó en un servidor **Ubuntu 24.04 (UBU-SOC)**, el cual actúa como el cerebro del SOC y del inventario. La arquitectura lógica es la siguiente:
