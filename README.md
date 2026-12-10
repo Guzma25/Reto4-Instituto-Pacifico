@@ -41,7 +41,7 @@ Se ejecutó el módulo **Security Configuration Assessment (SCA)** de Wazuh para
 
 | Sistema Operativo | Score Inicial ("Antes") | Controles Aplicados | Score Final ("Después") |
 | :--- | :--- | :--- | :--- |
-| **Ubuntu 24.04 (UBU-SOC)** | 48% | 10 controles priorizados | **47%** (Score global se mantiene por la rigurosidad del benchmark, pero los 10 controles aplicados se validaron como "Passed" en el SCA). |
+| **Ubuntu 24.04 (UBU-SOC)** | 47% | 10 controles priorizados | **47%** (Score global se mantiene por la rigurosidad del benchmark, pero los 10 controles aplicados se validaron como "Passed" en el SCA). |
 | **Windows Server 2022** | 23% | 10 controles priorizados | **38%** (Mejora de +15 puntos porcentuales). |
 
 *(Nota: Las capturas de pantalla de estos escaneos se encuentran en la sección de Evidencias).*
