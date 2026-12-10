@@ -5,40 +5,6 @@
 ## 1. Introducción y Contexto
 El presente repositorio documenta la implementación de un esquema de gobierno e identificación de activos para el Instituto Universitario del Pacífico. Ante la falta de visibilidad sobre el hardware y software de la organización, se desplegó una arquitectura de seguridad basada en el NIST CSF 2.0 (funciones Gobernar e Identificar), utilizando herramientas Open Source para inventariar, evaluar la postura de seguridad y detectar vulnerabilidades.
 
-graph TD
-    subgraph Laptop_Windows [Laptop Física Windows]
-        WIN[WIN-SRV22<br>10.10.10.10]
-        AgentW[GLPI Agent]
-        AgentWZ[Wazuh Agent]
-        WIN --- AgentW
-        WIN --- AgentWZ
-    end
-
-    subgraph Laptop_Ubuntu [Laptop Física Ubuntu - VMware]
-        subgraph VM_FortiGate [VM FortiGate]
-            FG[FortiGate LAN<br>10.10.10.1]
-        end
-        subgraph VM_UBU [VM UBU-SOC 10.10.10.20]
-            subgraph Docker [Docker Compose]
-                WAZUH[Wazuh Manager]
-                GLPI[GLPI Server]
-            end
-        end
-    end
-
-    AgentW -- "Puerto 8080 (Inventario)" --> GLPI
-    AgentWZ -- "Puerto 1514 (Logs)" --> WAZUH
-    WIN -- "Cable Ethernet" --- FG
-    FG -- "Red LAN 10.10.10.0/24" --- VM_UBU
-
-    classDef win fill:#0078D7,stroke:#fff,stroke-width:2px,color:#fff;
-    classDef ubu fill:#E95420,stroke:#fff,stroke-width:2px,color:#fff;
-    classDef fg fill:#EE3124,stroke:#fff,stroke-width:2px,color:#fff;
-    classDef docker fill:#2496ED,stroke:#fff,stroke-width:2px,color:#fff;
-    
-    class WIN,AgentW,AgentWZ win;
-    class VM_UBU,WAZUH,GLPI ubu;
-    class FG fg;
 
 ## 2. Arquitectura del Laboratorio
 El núcleo del laboratorio se desplegó en un servidor **Ubuntu 24.04 (UBU-SOC)**, el cual actúa como el cerebro del SOC y del inventario. La arquitectura lógica es la siguiente:
