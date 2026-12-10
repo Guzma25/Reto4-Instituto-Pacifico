@@ -72,8 +72,11 @@ Se definió la criticidad de los activos basándose en el impacto al negocio (Co
 **3. Evaluación SCA de Windows (38%):**
 ![SCA Windows]<img width="1164" height="577" alt="image" src="https://github.com/user-attachments/assets/5dd2affd-2b8e-45fc-bc23-1af8776ed050" />
 
+## 🐞 7. Informe de Vulnerabilidades
+Como parte de la identificación de activos, se detectó software desactualizado en el WIN-SRV22.
+![Vulnerabilidades](URL_DE_TU_IMAGEN_DE_VULNERABILIDADES)
 
-## 👥 7. Autores
+## 👥 8. Autores
 - [Einar Guzman]
 - [Juan Meneses]
 - [Keyse Gordon]
