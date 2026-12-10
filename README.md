@@ -76,7 +76,8 @@ Se definió la criticidad de los activos basándose en el impacto al negocio (Co
 
 ## 🐞 7. Informe de Vulnerabilidades
 Como parte de la identificación de activos, se detectó software desactualizado en el WIN-SRV22.
-![Vulnerabilidades]
+![Vulnerabilidades]<img width="1102" height="578" alt="image" src="https://github.com/user-attachments/assets/f98bfe95-daa6-485c-90d7-7fe85fbb17ef" />
+
 
 ## 👥 8. Autores
 - [Einar Guzman]
